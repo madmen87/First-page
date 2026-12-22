@@ -1,0 +1,162 @@
+body{
+margin: 0;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+.emp{
+
+    background-color: rgb(6, 6, 78);
+    display: flex;
+    flex-direction: row
+}
+h4{
+    color: white;
+    
+}
+
+.imagen{
+    margin-bottom: 20px;
+}
+.imagen.p{
+
+    text-align: center;
+}
+h2{
+font-size: 40px;
+color: white;
+
+}
+.texto{
+ margin-top: 80px;
+text-align: left;
+color: white;
+}
+
+.left,
+.right {
+  flex: 1;
+  display: flex;
+  flex-direction: column; 
+
+
+}
+
+.left{
+    margin-left: 100px;
+}
+.right{
+    margin-right: 100px;
+}
+
+ul{
+display: flex;
+flex-grow: 1;
+justify-content: end;
+list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+  margin-right: 25px;
+
+}
+.imagen{
+height:  200px;
+background-color: aliceblue;
+margin-top: 100px;
+}
+
+li{
+
+color: white;
+
+
+}
+h3{
+    text-align: center;
+}
+
+
+.dos div{
+
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+.conteiner {
+    display: flex;
+    gap: 80px;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;   /* caja arriba, texto abajo */
+    align-items: center;      /* centra caja y texto horizontalmente */
+  text-align: center;
+    width: 200px;             /* el texto se ajusta a este ancho */
+}
+
+.uno {
+    width: 100%;
+    height: 100px;
+    border: solid skyblue 5px;
+    box-sizing: border-box;
+      border-radius: 12px; 
+}
+
+.tres{
+background-color: rgb(185, 155, 155);
+flex: 1;
+}
+
+.cuatro{
+background-color: white;
+flex: 1;
+flex-basis: 250px;
+
+ display: flex;
+    justify-content: center;   /* centra horizontalmente */
+    align-items: center;       /* centra verticalmente */
+
+}
+.main{
+
+display: flex;
+    justify-content: space-between;  /* texto a la izquierda, botón a la derecha */
+    align-items: center;             /* ambos centrados verticalmente */
+    gap: 40px;                       /* separación mínima si el espacio se acaba */
+
+    width: 100%;
+    max-width: 520px;                /* no ocupa todo el ancho de la página */
+    box-sizing: border-box;
+    padding: 20px 60px;              /* aire arriba/abajo y a los lados */
+
+    background-color: #3b82f6;       /* azul de la imagen */
+    border-radius: 6px;
+    color: white;
+    font-family: Roboto, Arial, sans-serif;
+}
+
+.caja {
+    display: flex;
+    flex-direction: column;          /* título arriba, subtexto debajo */
+}
+.cinco{
+
+    background-color: rgb(6, 6, 78);
+    flex: 1;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.tres .texto{
+
+font-size: 35px;
+padding: 35px;
+text-align: center;
+}
+
+.texto p {
+    text-align: right;
+}
